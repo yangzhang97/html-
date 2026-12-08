@@ -1,0 +1,1 @@
+{"name":"ambiloop-coach-static","version":"1.0.0","private":true,"scripts":{"build":"unzip -q ambiloop-site.zip -d dist"}}
